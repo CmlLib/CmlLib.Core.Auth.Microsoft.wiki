@@ -18,13 +18,13 @@ It shows new Form/Window displaying Microsoft OAuth web page using WebView2.
 - WebView2 runtime required (end-user should install WebView2 runtime)
 - Only Windows 7+ supported
 
-#### [CmlLib.Core.Auth.Microsoft.UI.WinForm](../WinForm)
+#### [CmlLib.Core.Auth.Microsoft.UI.WinForm](WinForm)
 Provides WinForm [Form]() that display Microsoft OAuth login page and create the Minecraft session.
 
-#### [CmlLib.Core.Auth.Microsoft.UI.Wpf](../Wpf)
+#### [CmlLib.Core.Auth.Microsoft.UI.Wpf](Wpf)
 Provides Wpf [Window]() that display Microsoft OAuth login page and create the Minecraft session.
 
-## [CmlLib.Core.Auth.Microsoft.MsalClient](../MsalClient)
+## [CmlLib.Core.Auth.Microsoft.MsalClient](MsalClient)
 Provides wrapper class for minecraft login with [MSAL.NET](https://github.com/AzureAD/microsoft-authentication-library-for-dotnet) library.  
 All Microsoft OAuth process is handled by MSAL.NET. You can authenticate with embedded webview or system browser.
 - Support all platform (Windows, Linux, macOS)
