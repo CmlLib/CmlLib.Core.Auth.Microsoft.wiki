@@ -6,7 +6,7 @@ For Microsoft Xbox login, It requires three steps: **Microsoft OAuth**, **Xbox A
 This library wraps two library: [XboxAuthNet](https://github.com/AlphaBs/XboxAuthNet) for **Microsoft OAuth** and **Xbox authentication** feature, and [CmlLib.Core](https://github.com/CmlLib/CmlLib.Core) for **Minecraft authentication**.  
 However, **Microsoft OAuth** feature in this library is incomplete. Launcher should display Microsoft OAuth web page to user and the user should login within Microsoft's web page.  
 
-To display Microsoft OAuth web page, CmlLib provides two libraries: [CmlLib.Core.Auth.Microsoft.UI](#CmlLib.Core.Auth.Microsoft.UI) and [CmlLib.Core.Auth.Microsoft.MsalClient](#CmlLib.Core.Auth.Microsoft.Msal)
+To display Microsoft OAuth web page, CmlLib provides two libraries: [CmlLib.Core.Auth.Microsoft.UI](Home#CmlLib.Core.Auth.Microsoft.UI) and [CmlLib.Core.Auth.Microsoft.MsalClient](Home#CmlLib.Core.Auth.Microsoft.Msal)
 
 It also contains utility features like caching sessions and error handling.  
 
