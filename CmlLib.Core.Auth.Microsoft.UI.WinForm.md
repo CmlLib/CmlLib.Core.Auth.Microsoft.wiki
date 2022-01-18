@@ -1,0 +1,1 @@
+Provides WinForm Form that display Microsoft OAuth login page and create the Minecraft session.
