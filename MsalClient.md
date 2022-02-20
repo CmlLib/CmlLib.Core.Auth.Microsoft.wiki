@@ -27,7 +27,7 @@ Before to use MsalClient, You should acquire your own ClientID.
 IPublicClientApplication app = await MsalMinecraftLoginHelper.BuildApplicationWithCache("CLIENT-ID");
 ```
 
-### Login
+### LoginInteractive
 
 ```csharp
 MSession session; // result
