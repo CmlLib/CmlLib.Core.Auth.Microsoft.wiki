@@ -18,8 +18,12 @@ using Microsoft.Identity.Client;
 
 ### Initialize application
 
+Before to use MsalClient, You should acquire your own ClientID.
+[Create Client ID for MsalClient](https://github.com/CmlLib/CmlLib.Core.Auth.Microsoft/wiki/Create-Client-ID-for-MsalClient)
+
 ```csharp
 // 'app' is used during all authentication process. Initialize once and store at static field.
+// get your own CLIENT-ID: https://github.com/CmlLib/CmlLib.Core.Auth.Microsoft/wiki/Create-Client-ID-for-MsalClient
 IPublicClientApplication app = await MsalMinecraftLoginHelper.BuildApplicationWithCache("CLIENT-ID");
 ```
 
