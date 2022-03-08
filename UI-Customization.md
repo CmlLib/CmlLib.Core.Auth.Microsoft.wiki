@@ -1,5 +1,29 @@
 # UI Customization
 
+## WebView2
+
+### Set `CoreWebView2Environment`
+```csharp
+var login = new MicrosoftLoginForm(); // or new MicrosoftLoginWindow();
+login.WebView2Environment = async CoreWebView2Environment.CreateAsync(userDataFolder: "mydatafolder");
+```
+
+### Override `InitializeWebView2`
+```csharp
+class MyLoginForm : MicrosoftLoginForm
+{
+    // This method is called after WebView2 instance is added to form
+    protected override Task InitializeWebView2(WebView2 wv)
+    {
+        return base.InitializeWebView2(wv);
+    }
+}
+
+var login = new MyLoginForm();
+```
+
+## Texts
+
 ### Loading Text
 
 ```csharp
@@ -45,5 +69,19 @@ login.MessageStrings = new Dictionary<string, string>
     ["empty_token"] = "Token 이 빈 값입니다",
     ["empty_userhash"] = "UserHash 이 빈 값입니다",
     ["no_error_msg"] = "에러 메세지가 없습니다"
+}
+```
+
+## Exceptions
+
+Override `OnException`
+```csharp
+class MyLoginForm : MicrosoftLoginForm
+{
+    // This is called when Exception is thrown
+    protected override bool OnException(Exception ex)
+    {
+        return base.OnException(ex);
+    }
 }
 ```
