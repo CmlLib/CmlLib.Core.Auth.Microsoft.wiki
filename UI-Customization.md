@@ -5,7 +5,7 @@
 ### Set `CoreWebView2Environment`
 ```csharp
 var login = new MicrosoftLoginForm(); // or new MicrosoftLoginWindow();
-login.WebView2Environment = async CoreWebView2Environment.CreateAsync(userDataFolder: "mydatafolder");
+login.WebView2Environment = await CoreWebView2Environment.CreateAsync(userDataFolder: "mydatafolder");
 ```
 
 ### Override `InitializeWebView2`
