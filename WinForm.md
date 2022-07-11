@@ -25,7 +25,7 @@ using CmlLib.Core.Auth.Microsoft.UI.WinForm;
 
 ```csharp
 MicrosoftLoginForm loginForm = new MicrosoftLoginForm();
-MSession session = loginForm.ShowLoginDialog();
+MSession session = await loginForm.ShowLoginDialog();
 MessageBox.Show("Login success : " + session.Username);
 ```
 
