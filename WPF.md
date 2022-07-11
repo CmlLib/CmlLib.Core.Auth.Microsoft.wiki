@@ -7,9 +7,6 @@ Provides Wpf Window that display Microsoft OAuth login page and create the Minec
 Install Nuget package:
 - [CmlLib.Core.Auth.Microsoft.UI.Wpf](https://www.nuget.org/packages/CmlLib.Core.Auth.Microsoft.UI.Wpf)
 
-Make sure you also installed WebView2 nuget package:
-- [Microsoft.Web.WebView2](https://www.nuget.org/packages/Microsoft.Web.WebView2/)
-
 ## WebView2
 
 **Important!** All users (including end-user) should install WebView2 runtime.
@@ -28,11 +25,8 @@ using CmlLib.Core.Auth.Microsoft.UI.Wpf;
 
 ```csharp
 MicrosoftLoginWindow loginWindow = new MicrosoftLoginWindow();
-MSession session = loginWindow.ShowLoginDialog();
-if (session != null)
-  MessageBox.Show("Login success : " + session.Username);
-else
-  MessageBox.show("Failed to login");
+MSession session = await loginWindow.ShowLoginDialog();
+MessageBox.Show("Login success : " + session.Username);
 ```
 
 ### Logout
