@@ -38,7 +38,7 @@ loginWindow.LoadingText = "Hello Loading Wait plz";
 
 ### Error Messages
 
-*note: no error messages are appeared after v2.0.0. all error message will be thrown as exception*
+*note: you can't set error messages after v2.0.0. all error message will be thrown as exception*
 
 ```csharp
 // WinForm
@@ -76,7 +76,7 @@ login.MessageStrings = new Dictionary<string, string>
 
 ## Exceptions
 
-*note: LoginForm or LoginWindow does not handle exception after v2.0.0. *
+*note: you can't override this after v2.0.0, since LoginForm and LoginWindow does not handle exception anymore*
 
 Override `OnException`
 ```csharp
