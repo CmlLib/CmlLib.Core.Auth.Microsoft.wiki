@@ -7,9 +7,6 @@ Provides WinForm Form that display Microsoft OAuth login page and create the Min
 Install Nuget package:
 - [CmlLib.Core.Auth.Microsoft.UI.WinForm](https://www.nuget.org/packages/CmlLib.Core.Auth.Microsoft.UI.WinForm)
 
-Make sure you also installed WebView2 nuget package:
-- [Microsoft.Web.WebView2](https://www.nuget.org/packages/Microsoft.Web.WebView2/)
-
 ## WebView2
 
 **Important!** All users (including end-user) should install WebView2 runtime.
@@ -29,10 +26,7 @@ using CmlLib.Core.Auth.Microsoft.UI.WinForm;
 ```csharp
 MicrosoftLoginForm loginForm = new MicrosoftLoginForm();
 MSession session = loginForm.ShowLoginDialog();
-if (session != null)
-  MessageBox.Show("Login success : " + session.Username);
-else
-  MessageBox.show("Failed to login");
+MessageBox.Show("Login success : " + session.Username);
 ```
 
 ### Logout
