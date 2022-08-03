@@ -38,7 +38,7 @@ loginForm.ShowLogoutDialog();
 
 ### Example
 
-[WinFormTest project](https://github.com/CmlLib/CmlLib.Core.Auth.Microsoft.UI/blob/master/WinFormTest/Form1.cs)
+[WinFormTest project](https://github.com/CmlLib/CmlLib.Core.Auth.Microsoft/blob/master/src/samples/WinFormTest/Form1.cs)
 
 ## UI Customization
 
