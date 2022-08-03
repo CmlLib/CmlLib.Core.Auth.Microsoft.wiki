@@ -38,7 +38,7 @@ loginWindow.ShowLogoutDialog();
 
 ### Example
 
-[WpfTest project](https://github.com/CmlLib/CmlLib.Core.Auth.Microsoft.UI/blob/master/WpfTest/MainWindow.xaml.cs)
+[WpfTest project](https://github.com/CmlLib/CmlLib.Core.Auth.Microsoft.UI/blob/master/src/samples/WpfTest/MainWindow.xaml.cs)
 
 ## UI Customization
 
