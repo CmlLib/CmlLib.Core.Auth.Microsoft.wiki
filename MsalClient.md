@@ -129,7 +129,7 @@ Console:
 
 ## WinForm Example Project
 
-[MsalClientTest project](https://github.com/CmlLib/CmlLib.Core.Auth.Microsoft.UI/blob/master/MsalClientTest/Form1.cs)
+[MsalClientTest project](https://github.com/CmlLib/CmlLib.Core.Auth.Microsoft.UI/blob/master/src/samples/MsalClientTest/Form1.cs)
 
 <img src="https://user-images.githubusercontent.com/17783561/154950992-70c40ca5-fd5f-4058-b2cb-269ee0b6d537.png" width="500">
 
